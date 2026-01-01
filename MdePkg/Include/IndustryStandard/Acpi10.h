@@ -279,7 +279,7 @@ typedef PACKED struct {
   ACPI_LARGE_RESOURCE_HEADER    Header;
   UINT8                         InterruptVectorFlags;
   UINT8                         InterruptTableLength;
-  UINT32                        InterruptNumber[1];
+  UINT32                        InterruptNumber[];
 } EFI_ACPI_EXTENDED_INTERRUPT_DESCRIPTOR;
 
 #pragma pack()
