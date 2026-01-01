@@ -1584,7 +1584,7 @@ typedef struct {
   UINT32                 Len;    // Total length of the associated BLOCKs
 
   UINT32                 BlockNum;
-  NET_BLOCK              Block[1];
+  NET_BLOCK              Block[];
 } NET_VECTOR;
 
 //
@@ -1628,7 +1628,7 @@ typedef struct {
 
   UINT32            BlockOpNum;              // Total number of BlockOp in the buffer
   UINT32            TotalSize;               // Total size of the actual packet
-  NET_BLOCK_OP      BlockOp[1];              // Specify the position of actual packet
+  NET_BLOCK_OP      BlockOp[];              // Specify the position of actual packet
 } NET_BUF;
 
 //
