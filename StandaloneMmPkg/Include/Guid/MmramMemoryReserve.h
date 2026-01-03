@@ -47,7 +47,7 @@ typedef struct {
   /// Used throughout this protocol to describe the candidate
   /// regions for MMRAM that are supported by this platform.
   ///
-  EFI_MMRAM_DESCRIPTOR    Descriptor[1];
+  EFI_MMRAM_DESCRIPTOR    Descriptor[];
 } EFI_MMRAM_HOB_DESCRIPTOR_BLOCK;
 
 extern EFI_GUID  gEfiMmPeiSmramMemoryReserveGuid;
